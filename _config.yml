@@ -1,0 +1,20 @@
+title: Will Noble
+description: Projects, experiences, ideas, and the occasional rabbit hole.
+author: Will Noble
+url: https://willnoble.me
+baseurl: ""
+
+# Links shown in the header and footer. Leave a value empty to hide it.
+linkedin: ""
+github: willnoble
+
+permalink: /blog/:year/:month/:title/
+timezone: America/Los_Angeles
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
