@@ -5,7 +5,7 @@ url: https://willnoble.me
 baseurl: ""
 
 # Links shown in the header and footer. Leave a value empty to hide it.
-linkedin: ""
+linkedin: https://www.linkedin.com/in/wnoble/
 github: willnoble
 
 permalink: /blog/:year/:month/:title/
