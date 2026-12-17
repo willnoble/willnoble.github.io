@@ -1,0 +1,80 @@
+:root {
+  --bg: #fdfdfb;
+  --text: #22252a;
+  --muted: #6b7078;
+  --accent: #1f6f8b;
+  --rule: #e4e4e0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181b;
+    --text: #e6e6e3;
+    --muted: #9a9ea6;
+    --accent: #6cc3de;
+    --rule: #2c2f34;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 2rem 1.25rem 3rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 18px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-title { font-weight: 700; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+.site-header nav a { margin-left: 1.25rem; color: var(--muted); text-decoration: none; }
+.site-header nav a:first-child { margin-left: 0; }
+.site-header nav a:hover { color: var(--accent); }
+
+h1, h2 { line-height: 1.25; }
+h1 { font-size: 2rem; margin: 0 0 1.25rem; }
+h2 { font-size: 1.3rem; margin: 2.25rem 0 0.75rem; }
+
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin: 0.5rem 0; }
+.post-list time, .meta { color: var(--muted); font-size: 0.9rem; }
+.post-list time { display: inline-block; min-width: 7.5rem; }
+
+.meta { margin-top: -0.75rem; }
+.back { margin-top: 2.5rem; }
+
+img { max-width: 100%; height: auto; border-radius: 6px; }
+pre, code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.9em; }
+pre { overflow-x: auto; padding: 1rem; background: var(--rule); border-radius: 6px; }
+blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--rule); color: var(--muted); }
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.site-footer .links a { margin-left: 1rem; color: var(--muted); }
+.site-footer .links a:hover { color: var(--accent); }
